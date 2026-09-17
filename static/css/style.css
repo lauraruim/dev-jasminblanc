@@ -147,6 +147,17 @@ h4 {
     line-height: 1.8;
 }
 
+.pgto_total{
+    color: #000000;
+    font-weight: bold;
+}
+.valor_total{
+    color: #ff0000;
+    font-weight: bold;
+}
+.resumo_compra{
+    color: #838383;
+}
 
 .entrega-card {
     background-color: #eef3e9;
